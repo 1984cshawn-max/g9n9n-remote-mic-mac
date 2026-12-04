@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh_CN</string>
+	<key>CFBundleDisplayName</key>
+	<string>无线麦 Mac</string>
+	<key>CFBundleExecutable</key>
+	<string>XiaomiRemoteBridgeMac</string>
+	<key>CFBundleIdentifier</key>
+	<string>org.remotemic.mac.local</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleIconFile</key>
+	<string>RemoteMic.icns</string>
+	<key>CFBundleName</key>
+	<string>Remote Mic Mac</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.3</string>
+	<key>CFBundleVersion</key>
+	<string>4</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>12.0</string>
+	<key>LSUIElement</key>
+	<false/>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>连接你选择的小米或 Chromecast 蓝牙遥控器，接收按键和语音数据。</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>仅在你开启“兼容 Mac 键盘 Fn”并按住物理 Fn 键时，采集你选择的 Mac 音频输入（内置或外接）并转发到语音输出；松开即停止，不录音、不上传。</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>GPL-3.0-only</string>
+	<key>NSPrincipalClass</key>
+	<string>NSApplication</string>
+</dict>
+</plist>

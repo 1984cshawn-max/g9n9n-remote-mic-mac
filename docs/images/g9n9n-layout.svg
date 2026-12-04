@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="660" viewBox="0 0 920 660" role="img" aria-labelledby="title desc">
+<title id="title">G9N9N 遥控器语音键与配对按键</title><desc id="desc">顶部方向环；左列返回、主页、YouTube、电源；右列话筒、静音、Netflix、输入源；右侧音量键。话筒单击启停，返回加主页长按进入配对。</desc>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;fill:#20352e}.small{font-size:16px;fill:#566a61}.label{font-size:22px;font-weight:600}.key{fill:#fff;stroke:#bdcac2;stroke-width:1.5}.line{fill:none;stroke:#8fa69b;stroke-width:1.5}.accent{fill:#e0f0e8;stroke:#237956;stroke-width:2}</style>
+<rect width="920" height="660" rx="24" fill="#f5f8f5"/>
+<rect x="345" y="35" width="230" height="585" rx="108" fill="#e9eee9" stroke="#bdcac2" stroke-width="2"/>
+<circle cx="460" cy="150" r="88" class="key"/>
+<circle cx="460" cy="150" r="37" class="key"/>
+<text x="460" y="157" text-anchor="middle" font-size="19">OK</text>
+<text x="460" y="93" text-anchor="middle" font-size="25">↑</text><text x="460" y="223" text-anchor="middle" font-size="25">↓</text>
+<text x="397" y="158" text-anchor="middle" font-size="25">←</text><text x="523" y="158" text-anchor="middle" font-size="25">→</text>
+<rect x="572" y="110" width="28" height="96" rx="13" class="key"/><path d="M573 158h26" class="line"/>
+<text x="586" y="142" text-anchor="middle" font-size="18">+</text><text x="586" y="190" text-anchor="middle" font-size="18">−</text>
+<circle cx="410" cy="285" r="33" class="accent"/><text x="410" y="294" text-anchor="middle" font-size="31">↶</text>
+<circle cx="510" cy="285" r="33" fill="#237956"/>
+<rect x="504" y="268" width="12" height="23" rx="6" fill="none" stroke="white" stroke-width="2.2"/><path d="M499 282v4a11 11 0 0 0 22 0v-4m-11 15v8m-7 0h14" fill="none" stroke="white" stroke-width="2.2"/>
+<circle cx="410" cy="367" r="33" class="accent"/><path d="m396 367 14-13 14 13v15h-28zm10 15v-12h8v12" fill="none" stroke="#237956" stroke-width="2"/>
+<circle cx="510" cy="367" r="33" class="key"/><text x="510" y="373" text-anchor="middle" font-size="17">静音</text>
+<rect x="374" y="422" width="74" height="51" rx="25" class="key"/><text x="411" y="453" text-anchor="middle" font-size="15">YouTube</text>
+<rect x="473" y="422" width="74" height="51" rx="25" class="key"/><text x="510" y="453" text-anchor="middle" font-size="15">Netflix</text>
+<circle cx="410" cy="531" r="25" class="key"/><path d="M410 516v16m-8-12a13 13 0 1 0 16 0" fill="none" stroke="#566a61" stroke-width="2"/>
+<circle cx="510" cy="531" r="25" class="key"/><text x="510" y="538" text-anchor="middle" font-size="25">⇥</text>
+<path d="M546 285h92" class="line"/><circle cx="638" cy="285" r="3" fill="#237956"/>
+<text x="660" y="275" class="label">话筒 / 助手键</text><text x="660" y="307" class="small">单击开始，再按结束</text>
+<path d="M377 285H275v82h102" class="line"/><path d="M275 326H245" class="line"/>
+<text x="32" y="306" class="label">返回 + 主页</text><text x="32" y="339" class="small">同时长按约 3 秒进入配对</text><text x="32" y="369" class="small">在 Mac 蓝牙中连接遥控器</text>
+<path d="M600 154h38" class="line"/><text x="660" y="154" class="label">侧边音量 + / −</text>
+<path d="M372 150H245" class="line"/><text x="32" y="145" class="label">方向环与确定键</text><text x="32" y="177" class="small">普通按键可在应用内映射</text>
+<text x="460" y="642" text-anchor="middle" class="small">G9N9N 结构示意 · 非 Google 官方产品图 · 语音模式需先在应用中选择</text>
+</svg>

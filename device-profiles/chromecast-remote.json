@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "id": "chromecast-remote",
+  "displayName": "谷歌 Chromecast 遥控器",
+  "vendor": "Google",
+  "model": "Chromecast Voice Remote / G9N9N",
+  "support": {
+    "status": "research",
+    "notes": "已接入本地 Mac 实验版；已实现 CoreBluetooth ATVV、Google VID/PID 校验、IOHID 原始报告、手势映射；尚未完成 Mac 实体遥控器验收。 用户已确认电池仓型号 G9N9N；型号信息不替代本机 PnP ID 和实机验收。"
+  },
+  "identity": {
+    "bluetoothNames": [
+      "Chromecast Remote"
+    ],
+    "hid": {
+      "vendorId": 6353,
+      "productId": 37968
+    }
+  },
+  "transports": [
+    {
+      "kind": "ble-gatt",
+      "role": "voice-input",
+      "status": "research",
+      "notes": "Mac 本地版使用 CoreBluetooth 接收 ATVV 通知并发送控制；协议参考 Windows 实现，Mac 实机待验收。"
+    },
+    {
+      "kind": "bluetooth-hid",
+      "role": "button-input",
+      "status": "research",
+      "notes": "Mac 本地版通过 IOHID 读取目标设备原始报告，当前解析器参考 Windows 的 8 字节格式；实际 macOS 报告形状和独占能力待实机验证。"
+    }
+  ],
+  "capabilities": [
+    "voice-capture",
+    "press-to-talk",
+    "button-input",
+    "host-key-mapping"
+  ],
+  "platforms": [
+    {
+      "platform": "macos",
+      "status": "research",
+      "notes": "已接入本地 Mac 实验版；已实现 CoreBluetooth ATVV、Google VID/PID 校验、IOHID 原始报告、手势映射；尚未完成 Mac 实体遥控器验收。"
+    }
+  ],
+  "sources": [
+    "https://github.com/ZSTDJan/windows-remote-mic-app",
+    "https://github.com/nijez/open-voice-bridge",
+    "https://support.google.com/product-documentation/answer/4541589?hl=en-CA"
+  ]
+}
